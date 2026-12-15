@@ -1,4 +1,21 @@
-# Remotif.AI - Advanced Patient Management System
+<div align="center">
+
+# Remotif.AI
+
+### Remote patient monitoring with IoT sensors, ML and a health chatbot
+
+**ESP32/Arduino sensors stream vital signs; machine-learning models flag risks; a React front end manages patients, doctors and appointments; and a retrieval-augmented chatbot (OpenAI + Chroma) answers health questions.**
+
+[![React](https://img.shields.io/badge/React-front%20end-61DAFB?style=for-the-badge&logo=react&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![ESP32](https://img.shields.io/badge/ESP32-IoT-E7352C?style=for-the-badge&logo=espressif&logoColor=white)](#)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-1F6FEB?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDRoMTF2MmgtMTF6TTQgOWgxNnYyaC0xNnpNNCAxNGgxNnYyaC0xNnpNNCAxOWgxMXYyaC0xMXoiLz48L3N2Zz4=&logoColor=white)](https://deepwiki.com/Keerthivasan-Venkitajalam/remotif.ai)
+
+[Directory Structure](#directory-structure) • [Steps to Run the Chatbot](#steps-to-run-the-chatbot) • [Steps to Run the Frontend](#steps-to-run-the-frontend) • [Hardware Setup](#hardware-setup) • [ML Model Codes](#ml-model-codes)
+
+</div>
+
+---
 A remote health monitoring system using IoT that integrates sensors for vital sign tracking and machine learning for health predictions. Features include real-time monitoring, a health chatbot, and a collaborative platform for patients and doctors.
 Remotif.AI is a comprehensive healthcare management system designed to streamline operations and improve patient care. It features an intuitive interface for managing appointments, patient records, doctor information, and administrative tasks, leveraging advanced AI technologies for enhanced patient monitoring.
 
